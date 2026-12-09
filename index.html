@@ -23,27 +23,29 @@ developer, HTML">
 </head>
 <body>
   <header id="top">
-   
+
     <canvas id="logo" width="120" height="120">
         Adonias Hailu logo
     </canvas>
 
-    <h1>Adonias Hailu</h1>
+    <img src="images/profile.jpg"
+         alt="Portrait of Adonias Hailu"
+         title="Adonias Hailu"
+         width="200" height="200">
 
-  <img src="images/profile.jpg"
-     alt="Portrait of Adonias Hailu"
-     title="Adonias Hailu"
-     width="200" height="200">
-  <p class="tagline">Software Engineering student and app developer.</p>
-  <button type="button" class="btn"   onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-<dialog id="hireDialog">
-  <h2>Available for internships</h2>
-  <p>I am available for internships.</p>
-  <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
-  <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
- 
-  </header>
+    <div class="hero-text">
+        <h1>Adonias Hailu</h1>
+        <p class="tagline">Software Engineering student and app developer.</p>
+        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <dialog id="hireDialog">
+            <h2>Available for internships</h2>
+            <p>I am available for internships.</p>
+            <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
+            <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+        </dialog>
+    </div>
+
+</header>
  <nav>
     <a href="#about">About</a> 
     <a href="#skills">Skills</a> 
@@ -376,22 +378,21 @@ lt;/head&gt;
 Addis Ababa,<br>
 Ethiopia</p>
 
-<p>Email: <a href="mailto:adonias.hailu@aastustudent.edu.et">adonias.hailu@aastustudent.edu.et</a></p>
+<div class="contact-links">
+    <p>Email: <a href="mailto:adonias.hailu@aastustudent.edu.et">adonias.hailu@aastustudent.edu.et</a></p>
 
-<p>Phone: <a href="tel:+251946347478">+251&nbsp;946&nbsp;347&nbsp;478</a></p>
+    <p>Phone: <a href="tel:+251946347478">+251&nbsp;946&nbsp;347&nbsp;478</a></p>
 
-<p>GitHub: <a href="https://github.com/Adoniasio">github.com/Adoniasio</a></p>
+    <p>GitHub: <a href="https://github.com/Adoniasio">github.com/Adoniasio</a></p>
 
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/adonias-hailu-03a09236b/">linkedin.com/in/adonias-hailu-03a09236b</a></p>
 
-<p>LinkedIn: <a href="https://www.linkedin.com/in/adonias-hailu-03a09236b/">linkedin.com/in/adonias-hailu-03a09236b</a></p>
-
-
-<p>
-    <a href="files/cv.pdf" download>
-        Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)
-    </a>
-</p>
-
+    <p>
+        <a href="files/cv.pdf" download>
+            Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)
+        </a>
+    </p>
+</div>
 <h3>Connect with me</h3>
 
 <img src="images/connect-banner.png"
