@@ -22,7 +22,7 @@ developer, HTML">
  <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
-  <header>
+  <header id="top">
    
     <canvas id="logo" width="120" height="120">
         Adonias Hailu logo
@@ -42,7 +42,9 @@ developer, HTML">
   <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my CV</a>.</p>
   <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
 </dialog>
-  <nav>
+ 
+  </header>
+ <nav>
     <a href="#about">About</a> 
     <a href="#skills">Skills</a> 
     <a href="#projects">Projects</a> 
@@ -50,8 +52,6 @@ developer, HTML">
     <a href="#contact">Contact</a> 
     <a href="projects.html">All Projects</a>
   </nav>
-  </header>
-
 
   <main>
 <section id="about">
@@ -207,7 +207,7 @@ and <i>a little</i> backend work with
 
 <div>
     <figure>
-        <img src="images/Project-ecommerceHome.png"
+        <img   src="images/Project-ecommerceHome.png"
              alt="E-commerce Home Page"
              width="300">
         <figcaption>Home Page</figcaption>
@@ -215,21 +215,21 @@ and <i>a little</i> backend work with
   
 
     <figure>
-        <img src="images/Project-ecommerceCategory.png"
+        <img  src="images/Project-ecommerceCategory.png"
              alt="E-commerce Categories Page"
              width="300">
         <figcaption>Categories Page</figcaption>
     </figure>
 
     <figure>
-        <img src="images/Project-ecommerceCart.png"
+        <img  src="images/Project-ecommerceCart.png"
              alt="E-commerce Shopping Cart"
              width="300">
         <figcaption>Shopping Cart</figcaption>
     </figure>
 
     <figure>
-        <img src="images/Project-ecommerceProfile.png"
+        <img  src="images/Project-ecommerceProfile.png"
              alt="E-commerce Profile Page"
              width="300">
         <figcaption>Profile Page</figcaption>
@@ -239,28 +239,31 @@ and <i>a little</i> backend work with
   </article>
   <article class="card">
   <h3>Weather App</h3>
-  <img src="images/project-weather.png"
+  <img  src="images/project-weather.png"
      alt="Screenshot of my Weather App"
      width="400" height="300">
   <p>An app that shows current weather and forecast for a city the user searches for in real time.</p>
   </article>
   <article class="card">
-  <h3>Classlink (in progress)</h3>
-  <img src="images/project-classlink.png"
+  <h3>Classlink (in progress)<span class="badge">New</span></h3>
+  <img  src="images/project-classlink.png"
      alt="Screenshot of the ClassLink app home screen with a search bar, quick access buttons for classmates, courses and messages, and campus announcements"
      width="300">
   <p>A team project I am building with three classmates. ClassLink is an app that connects the students in our class, because the connection at our university is currently poor while the infrastructure is being improved. I work on the app's interface and user experience using Flutter, and we are still building it.</p>
 </article>
 <article>
 <h3>My First Program(a Webpage)</h3>
+
 <p>I wrote my first web page using HTML in Grade 10. It was my first experience creating something for the web.</p>
-<pre><code>&lt;!DOCTYPE html&gt;
+<pre >
+  <code>&lt;!DOCTYPE html&gt;
 &lt;html&gt;
 &lt;head&gt;
     &lt;title&gt;My First Web Page&lt;/title&gt;
-&lt;/head&gt;
+lt;/head&gt;
 &lt;body&gt;
     &lt;p&gt;This is my first web page.&lt;/p&gt;
+        &lt;!-- this comment is intentionally long so that the pre box needs a horizontal scroll bar --&gt;
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
 </article>
@@ -538,5 +541,6 @@ chartCtx.fillText("Flutter", 105, 145);
 chartCtx.fillText("HTML", 175, 145);
 chartCtx.fillText("JavaScript", 245, 145);
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
